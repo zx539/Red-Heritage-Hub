@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="Description">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="stylesheet" href="./assets/css/theme.css">
+</head>
+<body>
+  <div id="app">正在载入红色回忆...</div>
+  <script>
+    window.$docsify = {
+      loadNavbar: true,
+      loadSidebar: true,
+      relativePath: true,
+      coverpage: true,
+      onlyCover: true,
+      subMaxLevel: 2,
+      name: '红色文化学习平台',
+      repo: '',
+      alias: {
+        '/红色图书/.*/_sidebar.md': '/红色图书/_sidebar.md',
+        '/新时代光荣事迹/.*/_sidebar.md': '/新时代光荣事迹/_sidebar.md',
+        '/英雄事迹/.*/_sidebar.md': '/英雄事迹/_sidebar.md'
+      },
+      search: {
+        placeholder: '搜索关键词…',
+        noData: '暂无匹配内容',
+        depth: 2,
+        paths: 'auto'
+      }
+    }
+  </script>
+  <!-- Docsify v4 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+</body>
+</html>
